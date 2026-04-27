@@ -1,0 +1,28 @@
+main{
+    display: grid;
+    grid-template-columns: repeat(5, 370px);
+    gap: 10px;
+}
+main>section{
+    height: 100px;
+    border: 1px solid black;
+}
+@media(max-width:1500px){
+    main{
+        display: grid;
+        grid-template-columns: repeat(4, 370px);
+    }
+}
+@media(max-width:1100px){
+    main{
+        display: grid;
+        grid-template-columns: repeat(3, 370px);
+        gap: 10px;
+    }
+}
+@media(max-width:800px){
+    main{
+        display: grid;
+        grid-template-columns: repeat(2, 370px);
+    }
+}
